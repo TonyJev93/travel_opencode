@@ -1,0 +1,7 @@
+{
+  "rules": [
+    "When any task is completed, update TASK.md by changing `- [ ]` to `- [x]` for the corresponding item.",
+    "Always sync todo list progress with TASK.md file at the end of each phase or when explicitly completing tasks.",
+    "Use TASK.md as the source of truth for project progress tracking."
+  ]
+}
