@@ -7,6 +7,26 @@ When any task from TASK.md is completed:
 2. This applies to all phases and sub-tasks
 3. Sync at the end of each phase or when tasks are explicitly completed
 
+## Auto-Commit Rule (MANDATORY)
+
+When a complete phase is finished:
+1. Create atomic commits following conventional commit style (detected from git log)
+2. Split commits logically by domain/concern (separate commits for separate phases)
+3. Include descriptive commit messages with:
+   - Type and scope: `feat(backend):`, `docs:`, etc.
+   - Summary of what was implemented
+   - List of key components/endpoints in commit body
+4. Update TASK.md in a separate commit
+5. Push all commits to remote immediately
+
+**Commit pattern for this project:**
+- Language: English
+- Style: Semantic (Conventional Commits)
+- Format: `type(scope): description`
+- Examples: `feat(backend): add trip domain layer`, `docs: update task progress`
+
+**This rule applies to ALL future sessions and ALL AI assistants working on this project.**
+
 ## Source of Truth
 
 - **TASK.md**: Project progress tracking
