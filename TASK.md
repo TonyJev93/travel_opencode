@@ -57,38 +57,38 @@
 ## Phase 2: Backend - Trip Domain
 
 ### 2.1 Domain & Entity
-- [ ] **2.1.1** Create `Trip` entity (id, userId, title, description, startDate, endDate, status, createdAt, updatedAt)
-- [ ] **2.1.2** Create `TripStatus` enum (PLANNED, ONGOING, DONE)
+- [x] **2.1.1** Create `Trip` entity (id, userId, title, description, startDate, endDate, status, createdAt, updatedAt)
+- [x] **2.1.2** Create `TripStatus` enum (PLANNED, ONGOING, DONE)
 
 ### 2.2 Repository
-- [ ] **2.2.1** `TripRepository` (findByUserId, findByUserIdAndStatus)
+- [x] **2.2.1** `TripRepository` (findByUserId, findByUserIdAndStatus)
 
 ### 2.3 Service
-- [ ] **2.3.1** `TripService` - CRUD operations with user ownership validation
+- [x] **2.3.1** `TripService` - CRUD operations with user ownership validation
 
 ### 2.4 Controller & DTO
-- [ ] **2.4.1** `TripController` (GET/POST /api/trips, GET/PUT/DELETE /api/trips/{id})
-- [ ] **2.4.2** Request DTOs: CreateTripRequest, UpdateTripRequest
-- [ ] **2.4.3** Response DTOs: TripResponse, TripListResponse
+- [x] **2.4.1** `TripController` (GET/POST /api/trips, GET/PUT/DELETE /api/trips/{id})
+- [x] **2.4.2** Request DTOs: CreateTripRequest, UpdateTripRequest
+- [x] **2.4.3** Response DTOs: TripResponse, TripListResponse
 
 ---
 
 ## Phase 3: Backend - Plan Domain
 
 ### 3.1 Domain & Entity
-- [ ] **3.1.1** Create `DayPlan` entity (id, tripId, dayNumber, date)
-- [ ] **3.1.2** Create `PlanItem` entity (id, dayPlanId, place, note, cost, order)
+- [x] **3.1.1** Create `DayPlan` entity (id, tripId, dayNumber, date)
+- [x] **3.1.2** Create `PlanItem` entity (id, dayPlanId, place, note, cost, order)
 
 ### 3.2 Repository
-- [ ] **3.2.1** `DayPlanRepository` (findByTripId, findByTripIdOrderByDayNumber)
-- [ ] **3.2.2** `PlanItemRepository` (findByDayPlanId)
+- [x] **3.2.1** `DayPlanRepository` (findByTripId, findByTripIdOrderByDayNumber)
+- [x] **3.2.2** `PlanItemRepository` (findByDayPlanId)
 
 ### 3.3 Service
-- [ ] **3.3.1** `PlanService` - CRUD for day plans and items
+- [x] **3.3.1** `PlanService` - CRUD for day plans and items
 
 ### 3.4 Controller & DTO
-- [ ] **3.4.1** `PlanController` (GET/POST /api/trips/{id}/plans, PUT/DELETE /api/plans/{id})
-- [ ] **3.4.2** Request/Response DTOs for DayPlan and PlanItem
+- [x] **3.4.1** `PlanController` (GET/POST /api/trips/{id}/plans, PUT/DELETE /api/plans/{id})
+- [x] **3.4.2** Request/Response DTOs for DayPlan and PlanItem
 
 ---
 
